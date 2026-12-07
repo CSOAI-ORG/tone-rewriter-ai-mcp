@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/tone-rewriter-ai-mcp -->
-[![MCP Scorecard: 86/100](https://img.shields.io/badge/proofof.ai-86%2F100-5b21b6)](https://proofof.ai/scorecard/tone-rewriter-ai-mcp.html)
 
 # Tone Rewriter Ai MCP
 
@@ -12,7 +11,6 @@ mcp-name: io.github.CSOAI-ORG/tone-rewriter-ai-mcp
 # Tone Rewriter Ai
 
 [![PyPI](https://img.shields.io/pypi/v/tone-rewriter-ai-mcp)](https://pypi.org/project/tone-rewriter-ai-mcp/) [![Python](https://img.shields.io/pypi/pyversions/tone-rewriter-ai-mcp)](https://pypi.org/project/tone-rewriter-ai-mcp/)
-
 
 > By [MEOK AI Labs](https://meok.ai) — Text tone analysis and rewriting. Analyze, transform, and match text tone for professional, casual, formal, and other styles. By MEOK AI Labs.
 
@@ -98,11 +96,8 @@ Build something that touches users? You need compliance. MEOK ships 38 governanc
 npx meok-setup --pack governance
 ```
 
-
 → Full catalogue: [councilof.ai](https://councilof.ai)
 → MEOK AI Labs: [meok.ai](https://meok.ai)
-
-
 
 ## Configuration
 
