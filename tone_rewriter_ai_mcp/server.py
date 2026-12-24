@@ -3,7 +3,7 @@
 Tone Rewriter AI MCP — MEOK AI Labs. Text tone analysis, transformation, and style matching."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, re
 from datetime import datetime, timezone

@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "tone-rewriter-ai-mcp"
-version = "1.0.11"
+version = "1.0.12"
 readme = "README.md"
 description = "Tone Rewriter Ai MCP server. Tools: analyze tone, rewrite tone, compare tones. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,5 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-tone-rewriter-ai-mcp = "server:main"
-tone_rewriter_ai_mcp = "server:main"
+tone-rewriter-ai-mcp = "tone_rewriter_ai_mcp.server:main"
+tone_rewriter_ai_mcp = "tone_rewriter_ai_mcp.server:main"
+
+[tool.setuptools]
+packages = ["tone_rewriter_ai_mcp"]
